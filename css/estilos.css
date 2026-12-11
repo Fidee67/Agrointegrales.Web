@@ -559,3 +559,27 @@ footer {
 footer p+p {
   margin-top: 4px;
 }
+
+.contact .field {
+  margin-top: 28px;
+  max-width: 70ch;
+  border-left: 3px solid var(--wheat);
+  padding-left: 18px;
+}
+
+.contact .field h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.contact .field p + p {
+  margin-top: 10px;
+}
+
+.contact .field .closing {
+  font-weight: 600;
+}
+
+.contact .hours + .hours {
+  margin-top: 8px;
+}
