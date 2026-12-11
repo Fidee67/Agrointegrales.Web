@@ -131,7 +131,7 @@ nav a:hover {
   position: relative;
   color: #fff;
   padding: 0;
-  background: var(--moss-deep) url("img/hero.jpg") center/cover;
+ background: var(--moss-deep) url("../img/hero.jpg") center/cover;
 }
 
 .hero::before {
