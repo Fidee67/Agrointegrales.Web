@@ -89,20 +89,17 @@ footer{background:#0b0f0a;color:#9aa293;font-size:.85rem;padding:18px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* Textos nuevos: lema de portada, subtítulos */
 .hero .tagline{font:700 clamp(1.1rem,2.2vw,1.45rem)/1.3 var(--display);margin-bottom:14px}
 .areas-title{font-size:1.1rem;margin-bottom:14px}
 .card p{font-size:1rem;margin-bottom:10px}
 .exp-sub{font-size:1.15rem;margin-top:26px}
 
-/* Galería de obras y parcelas */
 .gallery{columns:2;column-gap:20px;margin-top:20px}
 .gallery figure{break-inside:avoid;margin-bottom:20px}
 .gallery img{width:100%;height:auto;border:1px solid var(--stone)}
 .gallery figcaption{font-size:.95rem;padding-top:6px}
 @media (max-width:860px){.gallery{columns:1}}
 
-/* Catálogo de productos */
 .catalog{margin-top:30px;display:grid;gap:12px}
 .catalog details{background:#fff;border:1px solid var(--stone)}
 .catalog summary{cursor:pointer;padding:16px 20px;font:700 1.05rem var(--display);color:var(--moss-deep);display:flex;align-items:center;gap:12px;list-style:none}
@@ -116,6 +113,5 @@ footer{background:#0b0f0a;color:#9aa293;font-size:.85rem;padding:18px 0}
 .catalog th:last-child,.catalog td:last-child{text-align:right}
 .price-note{font-size:.95rem;margin-top:16px;max-width:65ch}
 
-/* Ajustes que estaban definidos directamente en el HTML */
 .lead-spaced{margin-top:14px}
 .section-stone{background:var(--stone)}
